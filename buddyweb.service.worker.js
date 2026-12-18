@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797604181|16033720010';
+const CACHE_VERSION = '1797605260|17112931699';
 /** @type {string} */
 const CACHE_PREFIX = 'buddy-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
